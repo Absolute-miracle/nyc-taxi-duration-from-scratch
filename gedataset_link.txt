@@ -1,0 +1,6 @@
+Dataset: New York City Taxi Trip Duration (Kaggle)
+Download link: https://www.kaggle.com/c/nyc-taxi-trip-duration/data
+
+Instructions:
+1. Download train.csv and test.csv from the link above.
+2. Place them in the project root directory (or a /data folder) before running the notebook.
