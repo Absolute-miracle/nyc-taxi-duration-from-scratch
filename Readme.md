@@ -1,10 +1,10 @@
-# 🚕 NYC Taxi Trip Duration Predictor (Built From Scratch)
+#  NYC Taxi Trip Duration Predictor (Built From Scratch)
 
 A Machine Learning project that predicts how long a taxi ride in New York City will take—**built entirely from scratch using pure math and NumPy**, without relying on pre-built machine learning libraries like Scikit-Learn.
 
 ---
 
-## 💡 What Does This Project Do? (In Plain English)
+##  What Does This Project Do? (In Plain English)
 
 Imagine you hail a taxi in New York City. Before the car even moves, you want to know: **"How many minutes will this ride take?"**
 
@@ -15,7 +15,7 @@ Instead of using a "black-box" tool to do the heavy lifting, I cleaned the messy
 
 ---
 
-## 🧹 Step 1: Cleaning Messy Real-World Data
+##  Step 1: Cleaning Messy Real-World Data
 
 Real-world data is full of glitches. Before teaching the computer anything, I had to act as a detective and filter out impossible records:
 
@@ -25,7 +25,7 @@ Real-world data is full of glitches. Before teaching the computer anything, I ha
 
 ---
 
-## 🧠 Step 2: Teaching the Model to Understand Time & Space
+##  Step 2: Teaching the Model to Understand Time & Space
 
 Raw numbers like latitude, longitude, and timestamps don't mean much to a basic math formula. I transformed them into meaningful real-world insights:
 
@@ -35,7 +35,7 @@ Raw numbers like latitude, longitude, and timestamps don't mean much to a basic 
 
 ---
 
-## ⚙️ Step 3: The Math Engine (No ML Libraries Used)
+##  Step 3: The Math Engine (No ML Libraries Used)
 
 * **Algorithm:** Multiple Linear Regression solved analytically using the **Normal Equation** ($\theta = (X^T X)^{-1} X^T y$ via Moore-Penrose pseudoinverse for numerical stability).
 * **Tech Stack:** `Python`, `NumPy`, `Pandas`, `Matplotlib`.
@@ -43,7 +43,7 @@ Raw numbers like latitude, longitude, and timestamps don't mean much to a basic 
 
 ---
 
-## 📊 Visual Insights
+##  Visual Insights
 
 *(Tip: Export the two charts from your notebook and upload them to an `images/` folder in your repository to display them here!)*
 
@@ -52,7 +52,7 @@ Raw numbers like latitude, longitude, and timestamps don't mean much to a basic 
 
 ---
 
-## 🚀 How to Run This Project
+##  How to Run This Project
 
 1. **Clone the repository:**
    ```bash
@@ -70,7 +70,7 @@ Raw numbers like latitude, longitude, and timestamps don't mean much to a basic 
 
 ---
 
-## 👤 Author
+##  Author
 
 **Ahmed Shaban**  
 CS Student & ML Developer | Python, Data Analysis & Building ML from Scratch  
